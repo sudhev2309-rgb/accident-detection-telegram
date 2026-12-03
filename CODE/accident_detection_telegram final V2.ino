@@ -78,10 +78,10 @@
 // ---- Wi-Fi + Telegram -------------------------------------------------------
 // If any of WIFI_SSID / BOT_TOKEN / CHAT_ID is left as "YOUR_..." Telegram is
 // disabled automatically and everything else (including SMS) keeps working.
-#define WIFI_SSID      "LAVA"        // 2.4 GHz network (ESP32 has no 5 GHz)
-#define WIFI_PASSWORD  "12345678"    // "" for an open network
-#define BOT_TOKEN "8957382354:AAEsgqKgyM83C-HGt4cSMjudgAVf2b826rM"        // 
-#define CHAT_ID        "8964395791"          // your user / group / channel id 
+#define WIFI_SSID      "XXXXX"        // 2.4 GHz network (ESP32 has no 5 GHz)
+#define WIFI_PASSWORD  "XXXX"    // "" for an open network
+#define BOT_TOKEN "XXXXXXXXX"        // 
+#define CHAT_ID        "XXXXXXXXX"          // your user / group / channel id 
 
 // TLS: leave EMPTY ("") and the link is encrypted but the server certificate
 // is NOT verified (setInsecure). To verify it, paste the PEM of a root CA that
@@ -90,19 +90,19 @@
 #define TELEGRAM_ROOT_CA_PEM  ""
 
 // ---- SMS recipients (SIM800L), international format -------------------------
-#define SMS_NUMBER_1   "+918137009645"         // the number that was already in this sketch
-#define SMS_NUMBER_2   "+919747421010"         // <-- second recipient (X's = not configured, skipped)
+#define SMS_NUMBER_1   "+XXXXXXXXX"         // the number that was already in this sketch
+#define SMS_NUMBER_2   "+XXXXXXXXX"         // <-- second recipient (X's = not configured, skipped)
 
 // ---- Driver / vehicle details (used in the Telegram + SMS alerts) -----------
 // Any field left "" is simply omitted from the alert. Nothing is invented.
 // Keep each value short: one SMS holds 160 characters (long text = extra SMS).
 // Use plain GSM characters in these values (no emoji / accents) for the SMS.
-#define VEHICLE_NUMBER   "KL01AB1234"     // e.g. "KL 01 AB 1234"
-#define DRIVER_NAME      "ASHMIL"
-#define BLOOD_GROUP      "O+"     // e.g. "B+"
-#define GUARDIAN_NAME    "SHABANA"     // optional
-#define GUARDIAN_CONTACT "9961529352"     // e.g. "+919876543210"
-#define DRIVER_ADDRESS   "PARRAPUR KK KUND"     // Telegram only (not sent by SMS)
+#define VEHICLE_NUMBER   "XXXXXXX"     // e.g. "KL 01 AB 1234"
+#define DRIVER_NAME      "XXXXX"
+#define BLOOD_GROUP      "XX+"     // e.g. "B+"
+#define GUARDIAN_NAME    "XXX"     // optional
+#define GUARDIAN_CONTACT "XXXXXX"     // e.g. "+XXXXXXXX"
+#define DRIVER_ADDRESS   "XXX XXXX"     // Telegram only (not sent by SMS)
 
 // ---- Voice call + SMS split (SIM800L) ---------------------------------------
 // After the accident SMS the sketch CALLS this number and hangs up automatically
